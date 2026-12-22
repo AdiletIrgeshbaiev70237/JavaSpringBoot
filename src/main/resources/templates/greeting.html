@@ -1,0 +1,19 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Getting Started: Serving Web Content</title>
+    <meta charset="UTF-8">
+    <style>
+        img {
+            width: 500px;
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+<p th:text="'Hello, ' + ${name} + '!'"></p>
+<p>Lorem ipsum dolor sit amet.</p>
+<img th:src="@{/images/VistulaUniversity-logo.jpg}" alt="Vistula University logo"/>
+</body>
+</html>
